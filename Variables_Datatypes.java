@@ -20,7 +20,11 @@ public class Variables_Datatypes {
     Datatypes:
     
     int
-    String
-
+    String -> Multiple characters
+    long
+    float
+    double
+    char
+    boolean
 
  */
